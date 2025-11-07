@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">first app</string>
+    <string name="welcome_to_dollar_to_pkr_convertor">Welcome to dollar to pkr convertor</string>
+    <string name="convert_2_pkr">convert 2 pkr</string>
+    <string name="enter_amount_in_dollars">enter amount in dollars</string>
+    <string name="todo">TODO</string>
+</resources>
